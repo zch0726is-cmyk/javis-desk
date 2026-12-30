@@ -1,0 +1,44 @@
+# Build output
+/dist/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.mdb
+
+# Screenshots and images
+*.jpg
+*.jpeg
+*.png
+
+# Runtime state
+*.json
+eye-state.json
+eye-watch.json
+task-status.json
+apps.json
+cursor.state
+*.state
+*.log
+*.tmp
+*.bak
+*.b64
+
+# Local configuration and secrets
+webhook.secret
+webhook.url
+*.secret
+*.url
+.env
+.env.*
+.javis-desk/
+
+# Editor and OS files
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
